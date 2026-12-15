@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: node-app
-          image: imran5152/node-app:519b3997a0359d4122ffb08474ca536ab274b025
+          image: imran5152/node-app:6d609f7e414f2ec1c194653386f7f0a09814cbfa
           imagePullPolicy: Always
 
           ports:
